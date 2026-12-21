@@ -1,10 +1,10 @@
-FROM ubuntu:22.04
+FROM ubuntu:24.04
 SHELL ["/bin/bash", "-exo", "pipefail", "-c"]
 
 ENV DEBIAN_FRONTEND=noninteractive \
     TERM=dumb \
     PAGER=cat \
-    YQ_VERSION="v4.45.4"
+    YQ_VERSION="v4.55.1"
 # Configure environment
 # RUN echo 'APT::Get::Assume-Yes "true";' > /etc/apt/apt.conf.d/90circleci && \
 # 	echo 'DPkg::Options "--force-confnew";' >> /etc/apt/apt.conf.d/90circleci && \
@@ -33,7 +33,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 		file \
 		gettext-base \
 		gnupg \
+		rlwrap \
 		gzip \
+		git \
 		jq \
 		libcurl4-openssl-dev \
 		libmagic-dev \

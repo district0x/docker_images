@@ -12,7 +12,7 @@ WORKDIR /home/circleci/project
 LABEL com.circleci.preserve-entrypoint=true
 
 ENV PATH /home/circleci/.yarn/bin:$PATH
-ARG NODE_VERSION=24.22.1
+ARG NODE_VERSION=26.15.1
 ENV YARN_VERSION=1.22.22
 ENV DISPLAY=":99"
 
